@@ -305,10 +305,3 @@ else (首次联系):               → PX315
     → collector-PXxxx.perimeterx.net/api/v2/collector
 ```
 
-### 文件列表
-
-| 文件 | 说明 |
-|------|------|
-| `bypass_perimeterx_ssl.js` | SSL pinning 绕过 Frida 脚本 |
-| `px_payload_hook.js` | 设备信息采集 + 编码管道 Hook 脚本 (8个Hook类别) |
-| `px_payload_reconstruct.py` | 加密算法还原 Python 脚本 (编码/解码) |
